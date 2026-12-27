@@ -4,6 +4,8 @@
 
 **Fish with your right mouse button. Cast and reel in without ever clicking the bobber.**
 
+![The bobber glows on the bite](screenshots/bite.gif)
+
 A fishing helper for World of Warcraft: Retail, Forever and Classic. Your bobber glows the moment a fish bites.
 
 ## How it works
