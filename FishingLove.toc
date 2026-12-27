@@ -1,0 +1,30 @@
+## Interface: 120107, 16001, 11508, 11509, 20505, 20506, 50504
+## Title: Fishing <3
+## Notes: Fishing helper: right-click to cast and to reel in, louder splash, pole and weapon swap (not needed on retail), and a fish catch tracker.
+## Author: CalyieX
+## Version: 1.0.107
+## IconTexture: Interface\AddOns\FishingLove\Media\Angler
+## Category: Professions
+## SavedVariables: FishingLoveDB
+## SavedVariablesPerCharacter: FishingLoveCharDB
+## AddonCompartmentFunc: FishingLove_OnAddonCompartmentClick
+## X-Curse-Project-ID: 1898323
+## X-License: MIT
+## X-Based-On: Bobber 0.4.2 by averagenative
+
+Core.lua
+CVarLease.lua
+Probe.lua
+Themes.lua
+Casting.lua
+Zoom.lua
+Anchor.lua
+Sounds.lua
+Bite.lua
+Gear.lua
+Catches.lua
+Notices.lua
+WindowFrame.lua
+Window.lua
+Options.lua
+

@@ -1,0 +1,12 @@
+<Bindings>
+    <!--
+    Key bindings, listed under Options > Keybindings > AddOns > Fishing <3.
+    The labels are set in Core.lua. A "CLICK" binding clicks a secure button:
+    the two equip buttons are in Gear.lua.
+    -->
+    <Binding name="CLICK FishingLoveEquipPoleButton:LeftButton" header="FISHINGLOVE" category="ADDONS"/>
+    <Binding name="CLICK FishingLoveEquipWeaponsButton:LeftButton" category="ADDONS"/>
+    <Binding name="FISHINGLOVE_TOGGLE_WINDOW" category="ADDONS">
+        FishingLove_ToggleWindow()
+    </Binding>
+</Bindings>
