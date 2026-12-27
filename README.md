@@ -39,8 +39,8 @@ Fishing Love does not fish for you: every cast and every catch is your own click
 
 ## Videos
 
-- Forever: https://youtu.be/dYtNKKX6ye4
-- Retail: https://youtu.be/8LBv_7zD6lo
+- Forever: https://youtu.be/t7NpOh0KO08
+- Retail: https://youtu.be/2hHbU-3DuPo
 
 ## Download
 
